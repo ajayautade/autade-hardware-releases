@@ -1,4 +1,12 @@
 {
   "stable": null,
-  "beta": null
+  "beta": {
+    "versionCode": 101,
+    "versionName": "1.0.0",
+    "mandatory": false,
+    "changelog": "First full release: send bills on WhatsApp, GST and CA file, order list to bill, first prices page and store settings",
+    "sha256": "827a532ac31d91c41ad9f432a4176786b1f05a409e12ffcfb148328dc071965b",
+    "apkUrl": "https://github.com/ajayautade/autade-hardware-releases/releases/download/v1.0.0/AutadeHardware-1.0.0-101.apk",
+    "sourceCommit": "8c3f0a0519e8c0f7f9ff1f8cf445c6102d792083"
+  }
 }
