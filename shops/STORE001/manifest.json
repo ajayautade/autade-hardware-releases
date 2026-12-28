@@ -9,12 +9,12 @@
     "sourceCommit": "318da776079e2d7e348e817e3a33f3512aa8a503"
   },
   "beta": {
-    "versionCode": 102,
-    "versionName": "1.1.0",
+    "versionCode": 103,
+    "versionName": "1.2.0",
     "mandatory": false,
-    "changelog": "GST and CA pack with yearly accounts, a new quotations page, clearer invoices that start with the shop name, and billing higher up on the phone",
-    "sha256": "d46788df09f742b8bc0bdc1b9c06fefcaa37e4bf8b319f84f68f56a8f002454c",
-    "apkUrl": "https://github.com/ajayautade/autade-hardware-releases/releases/download/v1.1.0/AutadeHardware-1.1.0-102.apk",
-    "sourceCommit": "318da776079e2d7e348e817e3a33f3512aa8a503"
+    "changelog": "Karigar and commission, collections with promises, company rate lists, steel and tiles, estimates and sites, asked for, shade book, tools on rent, and a faster app with the new logo",
+    "sha256": "0c5faa5d64b715f539362f3b34f5a63833bc53b19ea494f318a644facb7bb13d",
+    "apkUrl": "https://github.com/ajayautade/autade-hardware-releases/releases/download/v1.2.0/AutadeHardware-1.2.0-103.apk",
+    "sourceCommit": "c55a0ead91eccc74d7e33473091ecf6d8661b5f0"
   }
 }
