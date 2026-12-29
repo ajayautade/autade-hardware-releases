@@ -9,12 +9,12 @@
     "sourceCommit": "318da776079e2d7e348e817e3a33f3512aa8a503"
   },
   "beta": {
-    "versionCode": 103,
-    "versionName": "1.2.0",
+    "versionCode": 104,
+    "versionName": "1.4.0",
     "mandatory": false,
-    "changelog": "Karigar and commission, collections with promises, company rate lists, steel and tiles, estimates and sites, asked for, shade book, tools on rent, and a faster app with the new logo",
-    "sha256": "0c5faa5d64b715f539362f3b34f5a63833bc53b19ea494f318a644facb7bb13d",
-    "apkUrl": "https://github.com/ajayautade/autade-hardware-releases/releases/download/v1.2.0/AutadeHardware-1.2.0-103.apk",
-    "sourceCommit": "c55a0ead91eccc74d7e33473091ecf6d8661b5f0"
+    "changelog": "A new, simpler design with gestures. Bills and other entries can be changed and deleted. GST billing can be turned on or off in Store settings. Reports for daily profit, stock value and purchases. A daily copy of your records on your phone.",
+    "sha256": "56994580462977c85e575e96e2ca4ece9fb2f30d99b34a336af006cd3c9a44ba",
+    "apkUrl": "https://github.com/ajayautade/autade-hardware-releases/releases/download/v1.4.0/AutadeHardware-1.4.0-104.apk",
+    "sourceCommit": "a687da01910983fcf4ec3d2ddcbd39c031f00e77"
   }
 }
