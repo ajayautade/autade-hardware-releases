@@ -9,12 +9,12 @@
     "sourceCommit": "3609795712d5be20fda5ea283284414a327e628e"
   },
   "beta": {
-    "versionCode": 105,
-    "versionName": "1.4.1",
+    "versionCode": 106,
+    "versionName": "1.5.0",
     "mandatory": false,
-    "changelog": "The app opens straight into your shop without a loading screen, moves less, and shows top products and who owes the most on a computer.",
-    "sha256": "cd898b8dc1fefae17f307cd7a2d376368da7517d7a30e8eedb9830426c9197c2",
-    "apkUrl": "https://github.com/ajayautade/autade-hardware-releases/releases/download/v1.4.1/AutadeHardware-1.4.1-105.apk",
-    "sourceCommit": "3609795712d5be20fda5ea283284414a327e628e"
+    "changelog": "The app is easier: fewer words and buttons, Take money with Cash, UPI or Udhaar in one tap, and a guide that shows you where to tap. See More, Help.",
+    "sha256": "a9c0d676fb8fa884988e81d7ccce6c41bc2f6997ef4f66e885eea2da2fee7a48",
+    "apkUrl": "https://github.com/ajayautade/autade-hardware-releases/releases/download/v1.5.0/AutadeHardware-1.5.0-106.apk",
+    "sourceCommit": "3b7d244d0ef8987bbc1a6ab75e2c932a5b0c46c5"
   }
 }
